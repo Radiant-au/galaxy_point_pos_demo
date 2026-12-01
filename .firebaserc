@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "my-utycc-project"
+  },
+  "targets": {
+    "my-utycc-project": {
+      "hosting": {
+        "pos-demo": [
+          "galaxy-point-pos-demo"
+        ]
+      }
+    }
+  }
+}
